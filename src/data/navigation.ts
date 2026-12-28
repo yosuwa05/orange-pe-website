@@ -48,7 +48,7 @@ export const ACCEPTED_CARDS: BadgeItem[] = [
 ];
 
 export const CONTACT_INFO = {
-  email: 'contact@grievance.in',
+  email: 'support@orangepe.in',
   phoneDisplay: '+91 7598210080',
   phoneHref: 'tel:+91 7598210080',
 };

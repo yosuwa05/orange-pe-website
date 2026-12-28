@@ -121,11 +121,10 @@ export function SupportPage() {
                     Grievance Officer
                   </small>
                   <b className="block font-head text-[16px] sm:text-[18px] my-0.5 break-all sm:break-words">
-                    contact@grievance.in
+                    Cybercell@orangepe.in
                   </b>
                   <p className="text-[14px] text-muted">
-                    If a complaint isn&apos;t resolved through support, write to
-                    Romesh.
+                    For any fraud-related issues or suspicious transactions, please reach out to Romesh
                   </p>
                 </div>
               </div>

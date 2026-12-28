@@ -40,9 +40,14 @@ export function HeroSection() {
             <span className="text-purple">Smarter Payments</span>
           </h1>
 
-          <p className="text-[clamp(17px,1.6vw,20px)] text-ink-2 max-w-[520px] mb-[34px]">
-            Power your credit card payments with your Orange Pe wallet.
+          <p className="text-[clamp(15px,1.4vw,18px)] text-ink-2 max-w-[520px] mb-[34px]">
+            Power your credit card payments with your Orange Pe wallet.Experience a smarter and more convenient way to manage your payments. Add money to your OrangePe Wallet using your credit card and use your wallet balance to pay your rent and education fees seamlessly.
           </p>
+
+          <p className="text-[clamp(17px,1.6vw,20px)] font-bold text-[#FF4500] max-w-[520px] mb-[34px]">
+            Add Money. Pay Easily. Enjoy More Convenience with Orange Pe.
+          </p>
+
 
           <StoreButtons variant="light" heroRing />
 
